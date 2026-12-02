@@ -58,3 +58,21 @@ Proyek ini dibuat untuk memenuhi tugas mata kuliah Mobile Programming.
 2. Buka terminal di folder project, lalu jalankan:
    ```bash
    flutter pub get
+   ```
+---
+
+## 📲 Cara Mengunduh dan Menginstal Aplikasi (APK)
+
+Bagi Anda yang hanya ingin mencoba aplikasi tanpa perlu melakukan *setup* kode program, Anda dapat langsung mengunduh file APK yang sudah siap pakai.
+
+### Langkah Instalasi:
+1. **Unduh File APK:**
+  - Buka tab **[Releases](../../releases)** di halaman repository GitHub ini.
+  - Cari versi terbaru (misal: *v1.0.0*).
+  - Klik pada file **`app-release.apk`** yang ada di bagian *Assets* untuk mengunduhnya.
+
+2. **Instalasi di HP Android:**
+  - Buka file `app-release.apk` yang sudah diunduh.
+  - Jika muncul peringatan "Untuk keamanan, HP Anda diblokir dari menginstal aplikasi dari sumber tidak dikenal", klik **Setelan (Settings)** lalu aktifkan opsi **Izinkan dari sumber ini (Allow from this source)**.
+  - Klik **Instal (Install)** dan tunggu hingga proses selesai.
+  - Buka aplikasi **Noom Noom**.
