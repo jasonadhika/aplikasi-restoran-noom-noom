@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761639574191",
+    "project_id": "noomnoom-uasmoprog",
+    "storage_bucket": "noomnoom-uasmoprog.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761639574191:android:30fe635e34af9bf25ad25a",
+        "android_client_info": {
+          "package_name": "com.noomnoom.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVH9pZc6DBuX3dgnrrCiveHs8UjQYy_3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
