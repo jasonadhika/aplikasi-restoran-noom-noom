@@ -203,7 +203,7 @@ class _MainScreenState extends State<MainScreen> {
         profile = profile.copyWith(loyaltyPoints: profile.loyaltyPoints - order.pointsUsed);
       }
 
-      if (order.voucherId.isNotEmpty) {
+      if (order.voucherId.isNotEmpty && profile.myVouchers.contains(order.voucherId)) {
         final updatedVouchers = List<String>.from(profile.myVouchers)..remove(order.voucherId);
         profile = profile.copyWith(myVouchers: updatedVouchers);
       }

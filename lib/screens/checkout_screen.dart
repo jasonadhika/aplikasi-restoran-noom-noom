@@ -225,7 +225,9 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
     setState(() {
       voucherError = null;
       voucherController.clear();
-      widget.profile.myVouchers.add(voucherId);
+      if (!widget.profile.myVouchers.contains(voucherId)) {
+        widget.profile.myVouchers.add(voucherId);
+      }
     });
 
     await widget.onProfileRefresh();
